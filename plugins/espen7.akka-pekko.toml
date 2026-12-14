@@ -9,4 +9,4 @@ sha256 = "e6208e1f6408e8b27c703eadaa4070639c05bae4a871ae1e4bd1b718cb67385d"
 [[versions]]
 version = "0.1.2"
 package = "https://github.com/espen7/openidea-akka-pekko-plugin/releases/download/v0.1.2/espen7.akka-pekko-0.1.2.oiplugin"
-sha256 = "7e70a3456551bd2fe759e74e511ca934aaf607468eb77d46897f335dec2d55a6"
+sha256 = "d9eab82f7c1457be419c35618665a3f5a6f184165428630bab2317493fd3bc21"
