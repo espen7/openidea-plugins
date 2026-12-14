@@ -5,3 +5,8 @@ suggest = ["pom.xml", "build.gradle", "build.gradle.kts", "build.sbt"]
 version = "0.1.1"
 package = "https://github.com/espen7/openidea-akka-pekko-plugin/releases/download/v0.1.1/espen7.akka-pekko-0.1.1.oiplugin"
 sha256 = "e6208e1f6408e8b27c703eadaa4070639c05bae4a871ae1e4bd1b718cb67385d"
+
+[[versions]]
+version = "0.1.2"
+package = "https://github.com/espen7/openidea-akka-pekko-plugin/releases/download/v0.1.2/espen7.akka-pekko-0.1.2.oiplugin"
+sha256 = "5deae1e597dda72b7acc00c66915067272d17e5f1b3b8090bab300caea097f3f"
